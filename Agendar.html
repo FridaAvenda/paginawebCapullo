@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Cita</title>
+    <link rel="icon" href="/assets/logo.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <img src="/assets/FONDO.avif" class="w-100 vh-100 object-fit-cover position-fixed top-0 start-0 z-n1" alt="Fondo salón">
+
+    <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Index.html">
+                <img src="/assets/logo.png" height="50" alt="Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="Index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="Agendar.html">Agendar</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="Ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="Tendencias.html">Tendencias</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-medium" href="SobreNosotros.html">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container flex-grow-1 d-flex align-items-center justify-content-center py-5">
+        <div class="col-12 col-lg-8">
+            <div class="card shadow p-4 rounded-4 bg-light bg-opacity-75 border-0">
+                <h2 class="text-center mb-4">Agenda tu cita</h2>
+                <form class="row g-3 needs-validation" novalidate>
+                    <div class="col-md-6">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="apellido" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" id="apellido" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="text" class="form-control" id="telefono" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="servicio" class="form-label">Servicio</label>
+                        <select class="form-select" id="servicio" required>
+                            <option selected disabled value="">Selecciona</option>
+                            <option>Gel Semipermanente</option>
+                            <option>Nivelación de Rubber</option>
+                            <option>Diseño de Uñas</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label d-block">Fecha</label>
+                        <div class="input-group">
+                            <select class="form-select" required>
+                                <option selected disabled value="">Día</option>
+                                <option>01</option><option>02</option><option>03</option><option>04</option><option>05</option>
+                                <option>06</option><option>07</option><option>08</option><option>09</option><option>10</option>
+                                <option>15</option><option>20</option><option>30</option>
+                            </select>
+                            <select class="form-select" required>
+                                <option selected disabled value="">Mes</option>
+                                <option>01</option><option>02</option><option>03</option><option>04</option>
+                                <option>05</option><option>06</option><option>07</option><option>08</option>
+                                <option>09</option><option>10</option><option>11</option><option>12</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="hora" class="form-label">Hora</label>
+                        <select class="form-select" id="hora" required>
+                            <option selected disabled value="">Selecciona</option>
+                            <option>9:00 am</option>
+                            <option>11:00 am</option>
+                            <option>1:00 pm</option>
+                            <option>3:00 pm</option>
+                            <option>5:00 pm</option>
+                            <option>7:00 pm</option>
+                        </select>
+                    </div>
+                    <div class="col-12 mt-4">
+                        <button class="btn btn-dark w-100 py-2 rounded-3" type="submit">Agendar cita</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center p-4 mt-auto bg-secondary-subtle text-dark">
+        <h5>Salón de Uñas</h5>
+        <p class="mb-1">Belleza, estilo y cuidado en cada detalle.</p>
+        <p class="mb-0 small">© 2026 Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
